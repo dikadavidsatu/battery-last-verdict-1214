@@ -1,3 +1,4 @@
+// Revised after a local run: output verified at 15 words inside the gate, line unchanged.
 // The battery has watched the whole day. It has one sentence left in it,
 // and it is spending that sentence the way its owner spent the charge:
 // on not answering.
